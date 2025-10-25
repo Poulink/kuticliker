@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kuti Clicker</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="menu">
+    <input id="roomName" placeholder="Название комнаты">
+    <input id="maxPlayers" type="number" placeholder="Макс игроков">
+    <button id="createRoom">Создать комнату</button>
+    <button id="joinRoom">Присоединиться</button>
+    <div id="messages"></div>
+</div>
+
+<div id="game" style="display:none;">
+    <h1>Очки: <span id="points">0</span></h1>
+    <img id="kuti" src="images/kuti.jpg" alt="Kuti" />
+    <h2>Игроки:</h2>
+    <ul id="playersList"></ul>
+</div>
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="client.js"></script>
+</body>
+</html>
